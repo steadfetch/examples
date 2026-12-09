@@ -170,7 +170,7 @@ function tamano({ base, head, autor, exentos }) {
   });
   const t = contarTamano(filas, configDe(mb));
   if (autorExento(autor, exentos)) return ok(`${t.archivos} archivos y ${t.lineas} líneas; ${autor} es autor de la Junta y no tiene tope de tamaño`);
-  if (t.archivos > 15 || t.lineas > 800) return falla([`${t.archivos} archivos y ${t.lineas} líneas: el máximo es 15 archivos y 800 líneas (parte la tarea)`]);
+  if (t.archivos > 15 || t.lineas > 5000) return falla([`${t.archivos} archivos y ${t.lineas} líneas: el máximo es 15 archivos y 5.000 líneas (parte la tarea)`]);
   return ok(`${t.archivos} archivos y ${t.lineas} líneas`);
 }
 

@@ -8,7 +8,7 @@
       "sha256": "eabe027d2b9682f180ccc57907a4cb5770b029100fac078c0fe3ccf0834d3cb3"
     },
     ".claude/VERSION": {
-      "sha256": "64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663"
+      "sha256": "10e2e117b01523891ca271a615ae36e9d5e52348fd7d642f66727602c1b8dcbe"
     },
     ".claude/agents/reviewer.md": {
       "sha256": "6fd18b6c65ef90a4a2053c5840068fc738f89429277a0747473b53206133cc78"
@@ -176,7 +176,7 @@
       "sha256": "7d9a83852475a9396e04c59c73df84ac24ee0f41322016de7c11c62138c2a8ca"
     },
     ".github/calidad/calidad-pr.mjs": {
-      "sha256": "4e54eca6b94d1c464439560392a074dd7b199d66163a65c00409850dd1c313ae"
+      "sha256": "af2786bb803f05ea03e6879cb82bdc856889c0084bac235662780e5d0fb81a43"
     },
     ".github/workflows/sf-calidad-pr.yml": {
       "sha256": "a44e9683b77c21fc961eca1f114281bb651750c36ab1c74d2f320fdb4d1b1409"
@@ -244,6 +244,6 @@
     ".github/calidad/calidad-pr.mjs",
     ".github/workflows/sf-calidad-pr.yml"
   ],
-  "template_commit": "530f3751480c880c49f06c4d8ee90f6b1ca98240",
-  "version": "1.3.0"
+  "template_commit": "7fdfa85c7e040bef7737c55ef80dd4e15eee402c",
+  "version": "1.3.1"
 }
