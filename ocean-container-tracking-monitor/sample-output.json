@@ -1,0 +1,61 @@
+[
+  {
+    "url": "https://ct.shipmentlink.com/servlet/TDB1_CargoTracking.do",
+    "scrapedAt": "2026-12-22T21:14:50.843Z",
+    "ref": "DRYU9684015",
+    "refType": "container",
+    "carrier": "evergreen",
+    "retrievedAt": "2026-12-22T21:14:50.843Z",
+    "events": [
+      {
+        "at": "2026-12-21",
+        "status": "Received (FCL)",
+        "location": "NINGBO, CHINA (CN)",
+        "weightKg": 29700,
+        "eta": "2027-01-20"
+      }
+    ],
+    "container": {
+      "number": "DRYU9684015",
+      "size": "40'(SH)"
+    },
+    "containers": [
+      {
+        "number": "DRYU9684015",
+        "size": "40'(SH)",
+        "at": "2026-12-21",
+        "status": "Received (FCL)",
+        "location": "NINGBO, CHINA (CN)"
+      }
+    ]
+  },
+  {
+    "url": "https://elines.coscoshipping.com/ebtracking/public/bill/containers/6468636830",
+    "scrapedAt": "2026-12-22T21:14:54.430Z",
+    "ref": "6468636830",
+    "refType": "bill_of_lading",
+    "carrier": "cosco",
+    "retrievedAt": "2026-12-22T21:14:54.430Z",
+    "events": [
+      {
+        "at": "2026-12-15T03:56:00Z",
+        "status": "Gate-out from Final Hub",
+        "location": "Trinity Terminal Port of Felixstowe,Felixstowe,England,United Kingdom"
+      }
+    ],
+    "containers": [
+      {
+        "number": "CSGU6362559",
+        "size": "40HQ",
+        "status": "Gate-out from Final Hub",
+        "location": "Trinity Terminal Port of Felixstowe,Felixstowe,England,United Kingdom",
+        "at": "2026-12-15T03:56:00Z",
+        "transport": "Truck"
+      }
+    ],
+    "container": {
+      "number": "CSGU6362559",
+      "size": "40HQ"
+    }
+  }
+]

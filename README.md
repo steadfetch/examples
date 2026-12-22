@@ -18,6 +18,7 @@ No token, credential or personal data is stored in these files.
 
 ## Start here
 
+- [`ocean-container-tracking-monitor/`](ocean-container-tracking-monitor/) — status of COSCO and Evergreen shipments
 - [`youtube-comments-scraper/`](youtube-comments-scraper/) — comments of any YouTube video as rows
 - [`google-hotels-scraper/`](google-hotels-scraper/) — hotel prices of a city from Google Hotels
 - [`career-site-jobs-scraper/`](career-site-jobs-scraper/) — open positions from company career sites
