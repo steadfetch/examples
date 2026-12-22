@@ -1,0 +1,132 @@
+{
+  "name": "COSCO and Evergreen Container Tracking Scraper - daily results to Google Sheets",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Setup (2 minutes)\n1. **Apify credential** — in the `Run the Actor` node create a *Header Auth* credential: header `Authorization`, value `Bearer YOUR_APIFY_TOKEN` (<https://console.apify.com/account/integrations>). The token lives in your n8n credential, never in this file.\n2. **Google Sheet** — in `Append rows to Google Sheet` paste your spreadsheet URL and tab name, and pick the Google credential n8n asks for.\n3. **Input** — edit the JSON body of `Run the Actor` (see the README), then activate.\n\nWorkflow by [Steadfetch](https://apify.com/steadfetch) — *web data that doesn't break*.",
+        "height": 340,
+        "width": 460,
+        "color": 5
+      },
+      "id": "625b9c64-bb8a-4393-9107-f0ad2cc9ca16",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -780,
+        -260
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "1fe5b316-b75a-45f2-a988-4794e32c567b",
+      "name": "Every morning at 07:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -560,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/steadfetch~ocean-container-tracking-monitor/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"refs\": [\n    \"DRYU9684015\",\n    \"6468636830\"\n  ],\n  \"carrier\": \"auto\"\n}",
+        "options": {
+          "timeout": 300000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "0832b2ca-145c-442e-8a5f-cc333ef6c2cf",
+      "name": "Run the Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -280,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 10000
+    },
+    {
+      "parameters": {
+        "columns": {
+          "value": {},
+          "mappingMode": "autoMapInputData"
+        },
+        "options": {},
+        "operation": "append",
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Sheet1"
+        },
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "https://docs.google.com/spreadsheets/d/PASTE_YOUR_SHEET_URL"
+        }
+      },
+      "id": "48660bd0-2580-4c33-9b19-4e9ffbc8d670",
+      "name": "Append rows to Google Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        0,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Every morning at 07:00": {
+      "main": [
+        [
+          {
+            "node": "Run the Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run the Actor": {
+      "main": [
+        [
+          {
+            "node": "Append rows to Google Sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "active": false
+}
