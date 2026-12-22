@@ -1,0 +1,128 @@
+[
+  {
+    "url": "https://suggestqueries.google.com/complete/search?client=chrome&q=solar+panels&hl=en&gl=us",
+    "title": "solar panels",
+    "scrapedAt": "2026-12-22T21:03:41.982Z",
+    "keyword": "solar panels",
+    "query": "solar panels",
+    "depth": 0,
+    "parentKeyword": null,
+    "expansion": "seed",
+    "language": "en",
+    "country": "us",
+    "client": "chrome",
+    "vertical": "web",
+    "suggestions": [
+      {
+        "suggestion": "solar panels for home",
+        "position": 0,
+        "relevance": 650,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          512
+        ]
+      },
+      {
+        "suggestion": "solar panels for sale",
+        "position": 1,
+        "relevance": 601,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          512
+        ]
+      },
+      {
+        "suggestion": "solar panels cost",
+        "position": 2,
+        "relevance": 600,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          512
+        ]
+      },
+      {
+        "suggestion": "solar panels harbor freight",
+        "position": 3,
+        "relevance": 561,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          512
+        ]
+      },
+      {
+        "suggestion": "solar panels for rv",
+        "position": 4,
+        "relevance": 560,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://suggestqueries.google.com/complete/search?client=chrome&q=who+solar+panels&hl=en&gl=us",
+    "title": "who solar panels",
+    "scrapedAt": "2026-12-22T21:03:42.151Z",
+    "keyword": "solar panels",
+    "query": "who solar panels",
+    "depth": 0,
+    "parentKeyword": "solar panels",
+    "expansion": "prefix:who",
+    "language": "en",
+    "country": "us",
+    "client": "chrome",
+    "vertical": "web",
+    "suggestions": [
+      {
+        "suggestion": "who solar panels work",
+        "position": 0,
+        "relevance": 601,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          512
+        ]
+      },
+      {
+        "suggestion": "who solar panels invented",
+        "position": 1,
+        "relevance": 600,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          22,
+          30
+        ]
+      },
+      {
+        "suggestion": "how solar panels are made",
+        "position": 2,
+        "relevance": 562,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          22,
+          30
+        ]
+      },
+      {
+        "suggestion": "which solar panels are best",
+        "position": 3,
+        "relevance": 561,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          22,
+          30
+        ]
+      },
+      {
+        "suggestion": "which solar panels are best in india",
+        "position": 4,
+        "relevance": 560,
+        "suggestionType": "QUERY",
+        "subtypes": [
+          22,
+          30
+        ]
+      }
+    ]
+  }
+]

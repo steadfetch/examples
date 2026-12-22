@@ -16,9 +16,16 @@ step-by-step `make-guide.md` for Make.
 
 No token, credential or personal data is stored in these files.
 
+## Start here
+
+- [`youtube-comments-scraper/`](youtube-comments-scraper/) — comments of any YouTube video as rows
+- [`google-hotels-scraper/`](google-hotels-scraper/) — hotel prices of a city from Google Hotels
+- [`career-site-jobs-scraper/`](career-site-jobs-scraper/) — open positions from company career sites
+- [`google-autocomplete-scraper/`](google-autocomplete-scraper/) — what Google suggests for a keyword
+
 ## Spain and Canary Islands tourism
 
-Start here: two Actors built for tourism data in Spain and the Canary Islands.
+Two Actors built for tourism data in Spain and the Canary Islands.
 
 - [`exceltur-indicadores-extractor/`](exceltur-indicadores-extractor/) — Spain tourism indicator
   series ([Exceltur](https://www.exceltur.org/))
